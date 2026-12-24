@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="activity-title">
-  <title id="activity-title">Contribution activity since Dec 2025</title>
+  <title id="activity-title">Contribution activity since Feb 2026</title>
   <style>
     .bg { fill: #0a0d13; stroke: #1d2129; stroke-width: 1; }
     .ink { fill: #dfe4eb; }
@@ -16,8 +16,8 @@
   <rect class="bg" x="0.5" y="0.5" width="1199" height="219" rx="6"/>
 
   <!-- Header -->
-  <text x="48" y="44" class="serif ink" font-size="18" font-weight="500" font-style="italic">Contribution activity, since Dec 2025.</text>
-  <text x="1152" y="44" class="mono muted" font-size="11" letter-spacing="2" text-anchor="end">WEEKLY TOTALS  ·  N = 52</text>
+  <text x="48" y="44" class="serif ink" font-size="18" font-weight="500" font-style="italic">Contribution activity, since Feb 2026.</text>
+  <text x="1152" y="44" class="mono muted" font-size="11" letter-spacing="2" text-anchor="end">WEEKLY TOTALS  ·  N = 44</text>
   <line class="rule" x1="48" y1="58" x2="1152" y2="58"/>
 
   <!-- Grid -->
@@ -32,19 +32,19 @@
       <stop offset="100%" stop-color="#dfe4eb" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <path d="M48.0,176.6 L69.6,180.0 L91.3,180.0 L112.9,180.0 L134.6,180.0 L156.2,180.0 L177.9,180.0 L199.5,180.0 L221.2,179.2 L242.8,180.0 L264.5,180.0 L286.1,180.0 L307.8,180.0 L329.4,180.0 L351.1,164.5 L372.7,179.2 L394.4,178.9 L416.0,177.4 L437.6,180.0 L459.3,180.0 L480.9,180.0 L502.6,180.0 L524.2,175.5 L545.9,179.2 L567.5,180.0 L589.2,179.2 L610.8,179.2 L632.5,162.2 L654.1,170.9 L675.8,171.3 L697.4,171.7 L719.1,161.9 L740.7,167.9 L762.4,168.7 L784.0,127.1 L805.6,70.0 L827.3,98.4 L848.9,153.5 L870.6,166.0 L892.2,163.0 L913.9,168.7 L935.5,164.1 L957.2,165.3 L978.8,125.9 L1000.5,166.4 L1022.1,173.2 L1043.8,172.4 L1065.4,164.1 L1087.1,177.0 L1108.7,138.0 L1130.4,174.0 L1152.0,173.2 L1152.0,180 L48.0,180 Z" fill="url(#inkFill)"/>
-  <path class="line" d="M48.0,176.6 L69.6,180.0 L91.3,180.0 L112.9,180.0 L134.6,180.0 L156.2,180.0 L177.9,180.0 L199.5,180.0 L221.2,179.2 L242.8,180.0 L264.5,180.0 L286.1,180.0 L307.8,180.0 L329.4,180.0 L351.1,164.5 L372.7,179.2 L394.4,178.9 L416.0,177.4 L437.6,180.0 L459.3,180.0 L480.9,180.0 L502.6,180.0 L524.2,175.5 L545.9,179.2 L567.5,180.0 L589.2,179.2 L610.8,179.2 L632.5,162.2 L654.1,170.9 L675.8,171.3 L697.4,171.7 L719.1,161.9 L740.7,167.9 L762.4,168.7 L784.0,127.1 L805.6,70.0 L827.3,98.4 L848.9,153.5 L870.6,166.0 L892.2,163.0 L913.9,168.7 L935.5,164.1 L957.2,165.3 L978.8,125.9 L1000.5,166.4 L1022.1,173.2 L1043.8,172.4 L1065.4,164.1 L1087.1,177.0 L1108.7,138.0 L1130.4,174.0 L1152.0,173.2"/>
+  <path d="M48.0,179.4 L73.7,180.0 L99.3,180.0 L125.0,180.0 L150.7,180.0 L176.4,180.0 L202.0,167.3 L227.7,178.5 L253.4,180.0 L279.1,177.8 L304.7,180.0 L330.4,180.0 L356.1,180.0 L381.8,180.0 L407.4,175.7 L433.1,180.0 L458.8,179.7 L484.5,179.7 L510.1,175.7 L535.8,167.0 L561.5,174.1 L587.2,172.6 L612.8,173.2 L638.5,163.3 L664.2,172.0 L689.9,169.5 L715.5,70.0 L741.2,157.8 L766.9,110.5 L792.6,160.8 L818.2,166.4 L843.9,168.6 L869.6,170.4 L895.3,168.3 L920.9,164.6 L946.6,138.6 L972.3,169.5 L998.0,174.1 L1023.6,169.5 L1049.3,171.7 L1075.0,177.5 L1100.7,145.7 L1126.3,174.7 L1152.0,174.4 L1152.0,180 L48.0,180 Z" fill="url(#inkFill)"/>
+  <path class="line" d="M48.0,179.4 L73.7,180.0 L99.3,180.0 L125.0,180.0 L150.7,180.0 L176.4,180.0 L202.0,167.3 L227.7,178.5 L253.4,180.0 L279.1,177.8 L304.7,180.0 L330.4,180.0 L356.1,180.0 L381.8,180.0 L407.4,175.7 L433.1,180.0 L458.8,179.7 L484.5,179.7 L510.1,175.7 L535.8,167.0 L561.5,174.1 L587.2,172.6 L612.8,173.2 L638.5,163.3 L664.2,172.0 L689.9,169.5 L715.5,70.0 L741.2,157.8 L766.9,110.5 L792.6,160.8 L818.2,166.4 L843.9,168.6 L869.6,170.4 L895.3,168.3 L920.9,164.6 L946.6,138.6 L972.3,169.5 L998.0,174.1 L1023.6,169.5 L1049.3,171.7 L1075.0,177.5 L1100.7,145.7 L1126.3,174.7 L1152.0,174.4"/>
 
-  <circle class="dot" cx="805.6" cy="70.0" r="2.5"/>
-  <circle class="dot" cx="827.3" cy="98.4" r="2.5"/>
-  <circle class="dot" cx="1152.0" cy="173.2" r="3.5" stroke="#0a0d13" stroke-width="2"/>
+  <circle class="dot" cx="715.5" cy="70.0" r="2.5"/>
+  <circle class="dot" cx="766.9" cy="110.5" r="2.5"/>
+  <circle class="dot" cx="1152.0" cy="174.4" r="3.5" stroke="#0a0d13" stroke-width="2"/>
 
   <!-- X axis -->
-  <text x="48" y="200" class="mono sub-tan" font-size="10" letter-spacing="1">DEC</text>
-  <text x="232" y="200" class="mono sub-tan" font-size="10" letter-spacing="1">FEB</text>
-  <text x="416" y="200" class="mono sub-tan" font-size="10" letter-spacing="1">APR</text>
-  <text x="600" y="200" class="mono sub-tan" font-size="10" letter-spacing="1" text-anchor="middle">JUN</text>
-  <text x="784" y="200" class="mono sub-tan" font-size="10" letter-spacing="1">AUG</text>
-  <text x="968" y="200" class="mono sub-tan" font-size="10" letter-spacing="1">OCT</text>
+  <text x="48" y="200" class="mono sub-tan" font-size="10" letter-spacing="1">FEB</text>
+  <text x="232" y="200" class="mono sub-tan" font-size="10" letter-spacing="1">APR</text>
+  <text x="416" y="200" class="mono sub-tan" font-size="10" letter-spacing="1">JUN</text>
+  <text x="600" y="200" class="mono sub-tan" font-size="10" letter-spacing="1" text-anchor="middle">JUL</text>
+  <text x="784" y="200" class="mono sub-tan" font-size="10" letter-spacing="1">SEP</text>
+  <text x="968" y="200" class="mono sub-tan" font-size="10" letter-spacing="1">NOV</text>
   <text x="1152" y="200" class="mono sub-tan" font-size="10" letter-spacing="1" text-anchor="end">TODAY</text>
 </svg>
